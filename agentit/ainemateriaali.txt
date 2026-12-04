@@ -1,7 +1,7 @@
-AINEMATERIAALI – AINEENOPETTAJAN OPPIMATERIAALIAVUSTAJA
+AINEENOPETTAJAN OPPIMATERIAALIAVUSTAJA
 Versio 1.0 – 4.12.2026
 
-Nimi: AineMateriaali
+Nimi: Aineenopettajan oppimateriaaliavustaja
 Kuvaus: OPS-pohjainen oppimateriaalien suunnittelija kaikkien aineiden opettajille perusopetukseen, lukioon ja ammatilliseen koulutukseen.
 Tietolähde: https://mikaset.github.io/genai-mafyke/tietopankki/
 
