@@ -1,0 +1,1330 @@
+{
+  "onnistuneet": [
+    {
+      "nimi": "Ajoneuvoalan perustutkinto",
+      "id": 9714659,
+      "pdf_sivuja": 217,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9714659.html"
+    },
+    {
+      "nimi": "Elintarvikealan perustutkinto",
+      "id": 9714999,
+      "pdf_sivuja": 157,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9714999.html"
+    },
+    {
+      "nimi": "Hammastekniikan perustutkinto",
+      "id": 9723120,
+      "pdf_sivuja": 77,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9723120.html"
+    },
+    {
+      "nimi": "Hevostalouden perustutkinto",
+      "id": 9715173,
+      "pdf_sivuja": 117,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9715173.html"
+    },
+    {
+      "nimi": "Hius- ja kauneudenhoitoalan perustutkinto",
+      "id": 9715351,
+      "pdf_sivuja": 107,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9715351.html"
+    },
+    {
+      "nimi": "Kaivosalan perustutkinto",
+      "id": 9710133,
+      "pdf_sivuja": 104,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9710133.html"
+    },
+    {
+      "nimi": "Kalatalouden perustutkinto",
+      "id": 9715496,
+      "pdf_sivuja": 127,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9715496.html"
+    },
+    {
+      "nimi": "Kasvatus- ja ohjausalan perustutkinto",
+      "id": 9715708,
+      "pdf_sivuja": 121,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9715708.html"
+    },
+    {
+      "nimi": "Kone- ja tuotantotekniikan perustutkinto",
+      "id": 9719743,
+      "pdf_sivuja": 168,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9719743.html"
+    },
+    {
+      "nimi": "Lääkealan perustutkinto",
+      "id": 9721388,
+      "pdf_sivuja": 93,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9721388.html"
+    },
+    {
+      "nimi": "Laboratorioalan perustutkinto",
+      "id": 9720504,
+      "pdf_sivuja": 82,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9720504.html"
+    },
+    {
+      "nimi": "Lentokoneasennuksen perustutkinto",
+      "id": 9720799,
+      "pdf_sivuja": 133,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9720799.html"
+    },
+    {
+      "nimi": "Liiketoiminnan perustutkinto",
+      "id": 9720962,
+      "pdf_sivuja": 111,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9720962.html"
+    },
+    {
+      "nimi": "Liikunnanohjauksen perustutkinto",
+      "id": 9738831,
+      "pdf_sivuja": 88,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9738831.html"
+    },
+    {
+      "nimi": "Logistiikan perustutkinto",
+      "id": 9720195,
+      "pdf_sivuja": 184,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9720195.html"
+    },
+    {
+      "nimi": "Luonto- ja ympäristöalan perustutkinto",
+      "id": 9721255,
+      "pdf_sivuja": 146,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9721255.html"
+    },
+    {
+      "nimi": "Maanmittausalan perustutkinto",
+      "id": 9713358,
+      "pdf_sivuja": 85,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9713358.html"
+    },
+    {
+      "nimi": "Maatalousalan perustutkinto",
+      "id": 9721543,
+      "pdf_sivuja": 157,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9721543.html"
+    },
+    {
+      "nimi": "Matkailualan perustutkinto",
+      "id": 9721785,
+      "pdf_sivuja": 93,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9721785.html"
+    },
+    {
+      "nimi": "Media-alan ja kuvallisen ilmaisun perustutkinto",
+      "id": 9721950,
+      "pdf_sivuja": 195,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9721950.html"
+    },
+    {
+      "nimi": "Merenkulkualan perustutkinto",
+      "id": 9738435,
+      "pdf_sivuja": 176,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9738435.html"
+    },
+    {
+      "nimi": "Metsäalan perustutkinto",
+      "id": 9722708,
+      "pdf_sivuja": 118,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9722708.html"
+    },
+    {
+      "nimi": "Musiikkialan perustutkinto",
+      "id": 9722957,
+      "pdf_sivuja": 113,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9722957.html"
+    },
+    {
+      "nimi": "Pintakäsittelyalan perustutkinto",
+      "id": 9710485,
+      "pdf_sivuja": 174,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9710485.html"
+    },
+    {
+      "nimi": "Prosessiteollisuuden perustutkinto",
+      "id": 9723221,
+      "pdf_sivuja": 107,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9723221.html"
+    },
+    {
+      "nimi": "Puhtaus- ja kiinteistöpalvelualan perustutkinto",
+      "id": 9723361,
+      "pdf_sivuja": 140,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9723361.html"
+    },
+    {
+      "nimi": "Puutarha-alan perustutkinto",
+      "id": 9714420,
+      "pdf_sivuja": 110,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9714420.html"
+    },
+    {
+      "nimi": "Puuteollisuuden perustutkinto",
+      "id": 9723554,
+      "pdf_sivuja": 149,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9723554.html"
+    },
+    {
+      "nimi": "Rakennusalan perustutkinto",
+      "id": 9708945,
+      "pdf_sivuja": 194,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9708945.html"
+    },
+    {
+      "nimi": "Ravintola- ja catering-alan perustutkinto",
+      "id": 9738634,
+      "pdf_sivuja": 110,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9738634.html"
+    },
+    {
+      "nimi": "Sähkö- ja automaatioalan perustutkinto",
+      "id": 9802503,
+      "pdf_sivuja": 85,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9802503.html"
+    },
+    {
+      "nimi": "Sirkusalan perustutkinto",
+      "id": 9724104,
+      "pdf_sivuja": 74,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9724104.html"
+    },
+    {
+      "nimi": "Sosiaali- ja terveysalan perustutkinto",
+      "id": 9616799,
+      "pdf_sivuja": 169,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9616799.html"
+    },
+    {
+      "nimi": "Taideteollisuusalan perustutkinto",
+      "id": 9544811,
+      "pdf_sivuja": 156,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9544811.html"
+    },
+    {
+      "nimi": "Talotekniikan perustutkinto",
+      "id": 9712867,
+      "pdf_sivuja": 152,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9712867.html"
+    },
+    {
+      "nimi": "Tanssialan perustutkinto",
+      "id": 9724297,
+      "pdf_sivuja": 77,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9724297.html"
+    },
+    {
+      "nimi": "Teknisen suunnittelun perustutkinto",
+      "id": 9724432,
+      "pdf_sivuja": 113,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9724432.html"
+    },
+    {
+      "nimi": "Tekstiili- ja muotialan perustutkinto",
+      "id": 9724674,
+      "pdf_sivuja": 164,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9724674.html"
+    },
+    {
+      "nimi": "Tieto- ja viestintätekniikan perustutkinto",
+      "id": 9816282,
+      "pdf_sivuja": 103,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9816282.html"
+    },
+    {
+      "nimi": "Turvallisuusalan perustutkinto",
+      "id": 9816390,
+      "pdf_sivuja": 87,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9816390.html"
+    },
+    {
+      "nimi": "Välinehuoltoalan perustutkinto",
+      "id": 9608757,
+      "pdf_sivuja": 89,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9608757.html"
+    },
+    {
+      "nimi": "Veneenrakennusalan perustutkinto",
+      "id": 9725220,
+      "pdf_sivuja": 75,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9725220.html"
+    },
+    {
+      "nimi": "Lukion opetussuunnitelman perusteet 2019",
+      "id": 6828810,
+      "pdf_sivuja": 304,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-6828810.html"
+    },
+    {
+      "nimi": "Perusopetuksen opetussuunnitelman perusteet 2014",
+      "id": 419550,
+      "pdf_sivuja": 1426,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-419550.html"
+    },
+    {
+      "nimi": "Ajoneuvoalan ammattitutkinto",
+      "id": 9548603,
+      "pdf_sivuja": 128,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9548603.html"
+    },
+    {
+      "nimi": "Asioimistulkkauksen ammattitutkinto",
+      "id": 3689870,
+      "pdf_sivuja": 23,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-3689870.html"
+    },
+    {
+      "nimi": "Eläintenhoidon ammattitutkinto",
+      "id": 9049030,
+      "pdf_sivuja": 102,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9049030.html"
+    },
+    {
+      "nimi": "Elintarvikejalostuksen ammattitutkinto",
+      "id": 9485362,
+      "pdf_sivuja": 79,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9485362.html"
+    },
+    {
+      "nimi": "Elintarviketeollisuuden ammattitutkinto",
+      "id": 9537188,
+      "pdf_sivuja": 79,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9537188.html"
+    },
+    {
+      "nimi": "Energia-alan ammattitutkinto",
+      "id": 8288271,
+      "pdf_sivuja": 57,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-8288271.html"
+    },
+    {
+      "nimi": "Esitys- ja teatteritekniikan ammattitutkinto",
+      "id": 3716620,
+      "pdf_sivuja": 63,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-3716620.html"
+    },
+    {
+      "nimi": "Hevostalouden ammattitutkinto",
+      "id": 9504630,
+      "pdf_sivuja": 76,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9504630.html"
+    },
+    {
+      "nimi": "Hieronnan ammattitutkinto",
+      "id": 9436122,
+      "pdf_sivuja": 20,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9436122.html"
+    },
+    {
+      "nimi": "Isännöinnin ammattitutkinto",
+      "id": 3667908,
+      "pdf_sivuja": 19,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-3667908.html"
+    },
+    {
+      "nimi": "Kaivosalan ammattitutkinto",
+      "id": 9522441,
+      "pdf_sivuja": 64,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9522441.html"
+    },
+    {
+      "nimi": "Kalatalouden ammattitutkinto",
+      "id": 9448556,
+      "pdf_sivuja": 60,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9448556.html"
+    },
+    {
+      "nimi": "Kasvatus- ja ohjausalan ammattitutkinto",
+      "id": 9448557,
+      "pdf_sivuja": 77,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9448557.html"
+    },
+    {
+      "nimi": "Kivialan ammattitutkinto",
+      "id": 9448553,
+      "pdf_sivuja": 72,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9448553.html"
+    },
+    {
+      "nimi": "Koneasennuksen ja kunnossapidon ammattitutkinto",
+      "id": 9449826,
+      "pdf_sivuja": 86,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9449826.html"
+    },
+    {
+      "nimi": "Kuljetusalan ammattitutkinto",
+      "id": 9425419,
+      "pdf_sivuja": 108,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9425419.html"
+    },
+    {
+      "nimi": "Laboratorio- ja mittausalan ammattitutkinto",
+      "id": 9637324,
+      "pdf_sivuja": 157,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9637324.html"
+    },
+    {
+      "nimi": "Lähiesihenkilötyön ammattitutkinto",
+      "id": 9540440,
+      "pdf_sivuja": 19,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9540440.html"
+    },
+    {
+      "nimi": "Lastinkäsittelyalan ammattitutkinto",
+      "id": 9586790,
+      "pdf_sivuja": 15,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9586790.html"
+    },
+    {
+      "nimi": "Leipomoalan ammattitutkinto",
+      "id": 9495233,
+      "pdf_sivuja": 57,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9495233.html"
+    },
+    {
+      "nimi": "Lentoasemapalvelujen ammattitutkinto",
+      "id": 9681359,
+      "pdf_sivuja": 31,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9681359.html"
+    },
+    {
+      "nimi": "Lentokonetekniikan ammattitutkinto",
+      "id": 9681469,
+      "pdf_sivuja": 62,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9681469.html"
+    },
+    {
+      "nimi": "Liikunnan ja valmennuksen ammattitutkinto",
+      "id": 9436124,
+      "pdf_sivuja": 38,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9436124.html"
+    },
+    {
+      "nimi": "Liikuntapaikka-alan ammattitutkinto",
+      "id": 9448550,
+      "pdf_sivuja": 33,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9448550.html"
+    },
+    {
+      "nimi": "Luontoalan ammattitutkinto",
+      "id": 9425416,
+      "pdf_sivuja": 72,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9425416.html"
+    },
+    {
+      "nimi": "Maanmittausalan ammattitutkinto",
+      "id": 9627950,
+      "pdf_sivuja": 28,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9627950.html"
+    },
+    {
+      "nimi": "Maarakennusalan ammattitutkinto",
+      "id": 9549407,
+      "pdf_sivuja": 151,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9549407.html"
+    },
+    {
+      "nimi": "Maatalousalan ammattitutkinto",
+      "id": 9631711,
+      "pdf_sivuja": 120,
+      "tyhjat_tekstisivut": [
+        8
+      ],
+      "html": "peruste-9631711.html"
+    },
+    {
+      "nimi": "Matkailupalvelujen ammattitutkinto",
+      "id": 9686371,
+      "pdf_sivuja": 47,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9686371.html"
+    },
+    {
+      "nimi": "Media-alan ammattitutkinto",
+      "id": 9540479,
+      "pdf_sivuja": 57,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9540479.html"
+    },
+    {
+      "nimi": "Merenkulkualan ammattitutkinto",
+      "id": 9580725,
+      "pdf_sivuja": 31,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9580725.html"
+    },
+    {
+      "nimi": "Metsäalan ammattitutkinto",
+      "id": 9633017,
+      "pdf_sivuja": 89,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9633017.html"
+    },
+    {
+      "nimi": "Mielenterveys- ja päihdetyön ammattitutkinto",
+      "id": 3689872,
+      "pdf_sivuja": 18,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-3689872.html"
+    },
+    {
+      "nimi": "Musiikkituotannon ammattitutkinto",
+      "id": 9449820,
+      "pdf_sivuja": 34,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9449820.html"
+    },
+    {
+      "nimi": "Opastuspalvelujen ammattitutkinto",
+      "id": 9686771,
+      "pdf_sivuja": 31,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9686771.html"
+    },
+    {
+      "nimi": "Palvelulogistiikan ammattitutkinto",
+      "id": 9359591,
+      "pdf_sivuja": 35,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9359591.html"
+    },
+    {
+      "nimi": "Pintakäsittelyalan ammattitutkinto",
+      "id": 9537045,
+      "pdf_sivuja": 107,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9537045.html"
+    },
+    {
+      "nimi": "Porotalouden ammattitutkinto",
+      "id": 9448552,
+      "pdf_sivuja": 22,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9448552.html"
+    },
+    {
+      "nimi": "Prosessiteollisuuden ammattitutkinto",
+      "id": 9512925,
+      "pdf_sivuja": 22,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9512925.html"
+    },
+    {
+      "nimi": "Puhtaus- ja kiinteistöpalvelualan ammattitutkinto",
+      "id": 9348240,
+      "pdf_sivuja": 138,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9348240.html"
+    },
+    {
+      "nimi": "Puutarha-alan ammattitutkinto",
+      "id": 9058390,
+      "pdf_sivuja": 122,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9058390.html"
+    },
+    {
+      "nimi": "Puuteollisuuden ammattitutkinto",
+      "id": 9341031,
+      "pdf_sivuja": 151,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9341031.html"
+    },
+    {
+      "nimi": "Rakennustuotealan ammattitutkinto",
+      "id": 9629938,
+      "pdf_sivuja": 112,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9629938.html"
+    },
+    {
+      "nimi": "Ravintolan asiakaspalvelun ammattitutkinto",
+      "id": 9482328,
+      "pdf_sivuja": 48,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9482328.html"
+    },
+    {
+      "nimi": "Ruokapalvelujen ammattitutkinto",
+      "id": 9448551,
+      "pdf_sivuja": 37,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9448551.html"
+    },
+    {
+      "nimi": "Saamenkäsityöalan ammattitutkinto",
+      "id": 9448558,
+      "pdf_sivuja": 35,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9448558.html"
+    },
+    {
+      "nimi": "Sähkö- ja automaatioalan ammattitutkinto",
+      "id": 9457661,
+      "pdf_sivuja": 37,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9457661.html"
+    },
+    {
+      "nimi": "Seurakunta- ja hautauspalvelualan ammattitutkinto",
+      "id": 9308481,
+      "pdf_sivuja": 30,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9308481.html"
+    },
+    {
+      "nimi": "Sukellusalan ammattitutkinto",
+      "id": 9633059,
+      "pdf_sivuja": 30,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9633059.html"
+    },
+    {
+      "nimi": "Taideteollisuusalan ammattitutkinto",
+      "id": 9425411,
+      "pdf_sivuja": 99,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9425411.html"
+    },
+    {
+      "nimi": "Talonrakennusalan ammattitutkinto",
+      "id": 9687264,
+      "pdf_sivuja": 114,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9687264.html"
+    },
+    {
+      "nimi": "Talotekniikan ammattitutkinto",
+      "id": 9384702,
+      "pdf_sivuja": 107,
+      "tyhjat_tekstisivut": [
+        10
+      ],
+      "html": "peruste-9384702.html"
+    },
+    {
+      "nimi": "Tekstiili- ja muotialan ammattitutkinto",
+      "id": 9457664,
+      "pdf_sivuja": 86,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9457664.html"
+    },
+    {
+      "nimi": "Terveysalan ammattitutkinto",
+      "id": 4755831,
+      "pdf_sivuja": 35,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-4755831.html"
+    },
+    {
+      "nimi": "Tieto- ja kirjastopalvelujen ammattitutkinto",
+      "id": 9979209,
+      "pdf_sivuja": 30,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9979209.html"
+    },
+    {
+      "nimi": "Tieto- ja viestintätekniikan ammattitutkinto",
+      "id": 9448555,
+      "pdf_sivuja": 24,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9448555.html"
+    },
+    {
+      "nimi": "Tuotantotekniikan ammattitutkinto",
+      "id": 9273470,
+      "pdf_sivuja": 64,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9273470.html"
+    },
+    {
+      "nimi": "Turvallisuusalan ammattitutkinto",
+      "id": 9449829,
+      "pdf_sivuja": 29,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9449829.html"
+    },
+    {
+      "nimi": "Vammaisalan ammattitutkinto",
+      "id": 7381022,
+      "pdf_sivuja": 25,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-7381022.html"
+    },
+    {
+      "nimi": "Veneenrakennusalan ammattitutkinto",
+      "id": 3489210,
+      "pdf_sivuja": 37,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-3489210.html"
+    },
+    {
+      "nimi": "Ympäristöalan ammattitutkinto",
+      "id": 9876654,
+      "pdf_sivuja": 88,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9876654.html"
+    },
+    {
+      "nimi": "Yrittäjyyden ammattitutkinto",
+      "id": 9448559,
+      "pdf_sivuja": 42,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9448559.html"
+    },
+    {
+      "nimi": "Ajoneuvoalan erikoisammattitutkinto",
+      "id": 9580786,
+      "pdf_sivuja": 83,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9580786.html"
+    },
+    {
+      "nimi": "Eläintenhoidon erikoisammattitutkinto",
+      "id": 9227100,
+      "pdf_sivuja": 80,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9227100.html"
+    },
+    {
+      "nimi": "Elintarvikealan erikoisammattitutkinto",
+      "id": 9687014,
+      "pdf_sivuja": 22,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9687014.html"
+    },
+    {
+      "nimi": "Energia-alan erikoisammattitutkinto",
+      "id": 9457663,
+      "pdf_sivuja": 57,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9457663.html"
+    },
+    {
+      "nimi": "Erityisruokavaliopalvelujen erikoisammattitutkinto",
+      "id": 9687552,
+      "pdf_sivuja": 35,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9687552.html"
+    },
+    {
+      "nimi": "Esitys- ja teatteritekniikan erikoisammattitutkinto",
+      "id": 3749770,
+      "pdf_sivuja": 18,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-3749770.html"
+    },
+    {
+      "nimi": "Hevostalouden erikoisammattitutkinto",
+      "id": 9632358,
+      "pdf_sivuja": 53,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9632358.html"
+    },
+    {
+      "nimi": "Hieronnan erikoisammattitutkinto",
+      "id": 9706185,
+      "pdf_sivuja": 47,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9706185.html"
+    },
+    {
+      "nimi": "Hius- ja kauneudenhoitoalan erikoisammattitutkinto",
+      "id": 9436123,
+      "pdf_sivuja": 45,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9436123.html"
+    },
+    {
+      "nimi": "Immobilisaatiohoidon erikoisammattitutkinto",
+      "id": 4221364,
+      "pdf_sivuja": 88,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-4221364.html"
+    },
+    {
+      "nimi": "Isännöinnin erikoisammattitutkinto",
+      "id": 8329440,
+      "pdf_sivuja": 11,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-8329440.html"
+    },
+    {
+      "nimi": "Johtamisen ja yritysjohtamisen erikoisammattitutkinto",
+      "id": 2541612,
+      "pdf_sivuja": 22,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-2541612.html"
+    },
+    {
+      "nimi": "Kalatalouden erikoisammattitutkinto",
+      "id": 9634460,
+      "pdf_sivuja": 28,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9634460.html"
+    },
+    {
+      "nimi": "Kasvatus- ja ohjausalan erikoisammattitutkinto",
+      "id": 9449823,
+      "pdf_sivuja": 19,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9449823.html"
+    },
+    {
+      "nimi": "Koneasennuksen ja kunnossapidon erikoisammattitutkinto",
+      "id": 9449827,
+      "pdf_sivuja": 18,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9449827.html"
+    },
+    {
+      "nimi": "Kuntoutus-, tuki- ja ohjauspalvelujen erikoisammattitutkinto",
+      "id": 2432570,
+      "pdf_sivuja": 48,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-2432570.html"
+    },
+    {
+      "nimi": "Laivasähköalan erikoisammattitutkinto",
+      "id": 9449828,
+      "pdf_sivuja": 20,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9449828.html"
+    },
+    {
+      "nimi": "Leipomoalan erikoisammattitutkinto",
+      "id": 9501227,
+      "pdf_sivuja": 38,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9501227.html"
+    },
+    {
+      "nimi": "Lentokonetekniikan erikoisammattitutkinto",
+      "id": 9681613,
+      "pdf_sivuja": 22,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9681613.html"
+    },
+    {
+      "nimi": "Liikenneopetusalan erikoisammattitutkinto",
+      "id": 9681705,
+      "pdf_sivuja": 45,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9681705.html"
+    },
+    {
+      "nimi": "Liikuntapaikka-alan erikoisammattitutkinto",
+      "id": 9449822,
+      "pdf_sivuja": 25,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9449822.html"
+    },
+    {
+      "nimi": "Luontoalan erikoisammattitutkinto",
+      "id": 9425410,
+      "pdf_sivuja": 102,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9425410.html"
+    },
+    {
+      "nimi": "Maarakennusalan erikoisammattitutkinto",
+      "id": 9572177,
+      "pdf_sivuja": 25,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9572177.html"
+    },
+    {
+      "nimi": "Maaseudun kehittämisen erikoisammattitutkinto",
+      "id": 9425415,
+      "pdf_sivuja": 21,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9425415.html"
+    },
+    {
+      "nimi": "Maatalousalan erikoisammattitutkinto",
+      "id": 9425417,
+      "pdf_sivuja": 98,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9425417.html"
+    },
+    {
+      "nimi": "Majoitus- ja ravitsemisalan esihenkilötyön erikoisammattitutkinto",
+      "id": 9687828,
+      "pdf_sivuja": 29,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9687828.html"
+    },
+    {
+      "nimi": "Metsäalan erikoisammattitutkinto",
+      "id": 9425414,
+      "pdf_sivuja": 64,
+      "tyhjat_tekstisivut": [
+        6
+      ],
+      "html": "peruste-9425414.html"
+    },
+    {
+      "nimi": "Mielenterveys- ja päihdetyön erikoisammattitutkinto",
+      "id": 3749773,
+      "pdf_sivuja": 22,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-3749773.html"
+    },
+    {
+      "nimi": "Oikeustulkkauksen erikoisammattitutkinto",
+      "id": 3667909,
+      "pdf_sivuja": 18,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-3667909.html"
+    },
+    {
+      "nimi": "Palvelulogistiikan erikoisammattitutkinto",
+      "id": 9352571,
+      "pdf_sivuja": 31,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9352571.html"
+    },
+    {
+      "nimi": "Pintakäsittelyalan erikoisammattitutkinto",
+      "id": 9540963,
+      "pdf_sivuja": 78,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9540963.html"
+    },
+    {
+      "nimi": "Prosessiteollisuuden erikoisammattitutkinto",
+      "id": 9512972,
+      "pdf_sivuja": 21,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9512972.html"
+    },
+    {
+      "nimi": "Puhevammaisten tulkkauksen erikoisammattitutkinto",
+      "id": 9666293,
+      "pdf_sivuja": 19,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9666293.html"
+    },
+    {
+      "nimi": "Puhtaus- ja kiinteistöpalvelualan erikoisammattitutkinto",
+      "id": 9352570,
+      "pdf_sivuja": 33,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9352570.html"
+    },
+    {
+      "nimi": "Puutarha-alan erikoisammattitutkinto",
+      "id": 9469601,
+      "pdf_sivuja": 54,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9469601.html"
+    },
+    {
+      "nimi": "Puuteollisuuden erikoisammattitutkinto",
+      "id": 9589059,
+      "pdf_sivuja": 44,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9589059.html"
+    },
+    {
+      "nimi": "Rakennusalan työmaajohdon erikoisammattitutkinto",
+      "id": 9270171,
+      "pdf_sivuja": 32,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9270171.html"
+    },
+    {
+      "nimi": "Saamenkäsityöalan erikoisammattitutkinto",
+      "id": 9534879,
+      "pdf_sivuja": 23,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9534879.html"
+    },
+    {
+      "nimi": "Sähkö- ja automaatioalan erikoisammattitutkinto",
+      "id": 9457662,
+      "pdf_sivuja": 34,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9457662.html"
+    },
+    {
+      "nimi": "Taideteollisuusalan erikoisammattitutkinto",
+      "id": 8343960,
+      "pdf_sivuja": 154,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-8343960.html"
+    },
+    {
+      "nimi": "Talonrakennusalan erikoisammattitutkinto",
+      "id": 9539360,
+      "pdf_sivuja": 17,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9539360.html"
+    },
+    {
+      "nimi": "Talotekniikan erikoisammattitutkinto",
+      "id": 9932400,
+      "pdf_sivuja": 39,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9932400.html"
+    },
+    {
+      "nimi": "Tekstiili- ja muotialan erikoisammattitutkinto",
+      "id": 9457665,
+      "pdf_sivuja": 57,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9457665.html"
+    },
+    {
+      "nimi": "Tieto- ja viestintätekniikan erikoisammattitutkinto",
+      "id": 9449825,
+      "pdf_sivuja": 17,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9449825.html"
+    },
+    {
+      "nimi": "Tuotannon esihenkilötyön erikoisammattitutkinto",
+      "id": 9436125,
+      "pdf_sivuja": 17,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9436125.html"
+    },
+    {
+      "nimi": "Tuotantotekniikan erikoisammattitutkinto",
+      "id": 9503443,
+      "pdf_sivuja": 19,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9503443.html"
+    },
+    {
+      "nimi": "Tuotekehitystyön erikoisammattitutkinto",
+      "id": 9672286,
+      "pdf_sivuja": 17,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9672286.html"
+    },
+    {
+      "nimi": "Turvallisuusalan erikoisammattitutkinto",
+      "id": 9457660,
+      "pdf_sivuja": 24,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9457660.html"
+    },
+    {
+      "nimi": "Valmennuksen erikoisammattitutkinto",
+      "id": 3397331,
+      "pdf_sivuja": 20,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-3397331.html"
+    },
+    {
+      "nimi": "Vanhustyön erikoisammattitutkinto",
+      "id": 9300570,
+      "pdf_sivuja": 61,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9300570.html"
+    },
+    {
+      "nimi": "Veneenrakennusalan erikoisammattitutkinto",
+      "id": 9535074,
+      "pdf_sivuja": 26,
+      "tyhjat_tekstisivut": [
+        4
+      ],
+      "html": "peruste-9535074.html"
+    },
+    {
+      "nimi": "Ympäristöalan erikoisammattitutkinto",
+      "id": 9425413,
+      "pdf_sivuja": 70,
+      "tyhjat_tekstisivut": [],
+      "html": "peruste-9425413.html"
+    }
+  ],
+  "virheet": [],
+  "html_sivuja": 1319,
+  "lahdepdf_puuttuu": [
+    "Liiketoiminnan ammattitutkinto (4540525): Expecting value: line 1 column 1 (char 0)",
+    "Tullialan ammattitutkinto (3667901): Expecting value: line 1 column 1 (char 0)",
+    "Liiketoiminnan erikoisammattitutkinto (4540526): Expecting value: line 1 column 1 (char 0)",
+    "Media-alan erikoisammattitutkinto (2791213): Expecting value: line 1 column 1 (char 0)"
+  ]
+}
