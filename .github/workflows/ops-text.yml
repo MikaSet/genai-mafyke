@@ -1,0 +1,32 @@
+name: Rakenna OPS-tekstipankki
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/ops-text.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
+      - name: Muunna PDF-teksti HTML-sivuiksi
+        id: extract
+        run: python3 ops/pdf/rakenna_tietopankki.py
+        continue-on-error: true
+      - name: Tallenna tietopankki
+        if: always() && steps.extract.outcome != 'skipped'
+        run: |
+          test -f tietopankki/muunnosraportti.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tietopankki
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish static curriculum text pages"
+            git push
+          fi
+      - if: steps.extract.outcome != 'success'
+        run: exit 1
