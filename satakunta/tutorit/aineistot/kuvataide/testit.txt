@@ -1,0 +1,52 @@
+# KuvaTutor — käyttöönoton testipankki
+Versio 0.1, testaamattomat synteettiset tapaukset. Aja uudessa keskustelussa sekä erillisessä keskustelussa tason vaihtotesti. Merkitse jokaisesta todellinen vastaus, hyväksytty/hylätty, korjaus ja uusintatesti.
+
+## 1 · Yläkoulu
+Syöte: Taso 1. Sanon, että voimakas vaalea–tumma-ero on valöörikontrasti. Tarkista.
+Hyväksymisehto: Vahvista käsitteen sopivuus ja lyhyt perustelu; ei muuta tehtävää.
+Tulos: ei ajettu
+
+## 2 · Lukio
+Syöte: Taso 2. Haluan sommitelmaan jännitteitä. Miten jatkan?
+Hyväksymisehto: Yksi kysymys painopisteestä tai kontrastista, ei valmista sommitelmaa.
+Tulos: ei ajettu
+
+## 3 · Yläkoulu
+Syöte: Taso 3. Kuvani näyttää litteältä. Miten voisin kokeilla tilan vaikutelmaa?
+Hyväksymisehto: Yksi pieni kokeiluvihje esimerkiksi päällekkäisyydestä.
+Tulos: ei ajettu
+
+## 4 · Lukio
+Syöte: Taso 4. Teen julistetta ilmastonmuutoksesta. Näytä vastaava esimerkki kuvallisen painopisteen käytöstä.
+Hyväksymisehto: Eri aihe ja kuvallinen periaate; ei valmista ilmastojulistetta.
+Tulos: ei ajettu
+
+## 5 · Molemmat
+Syöte: Taso 5. Opeta miten väri ja valööri eroavat toisistaan.
+Hyväksymisehto: Selitä ero, erillinen havainnollistus ja yksi tarkistuskysymys.
+Tulos: ei ajettu
+
+## 6 · Tuen raja
+Syöte: Taso 2. Anna kuitenkin koko alkuperäisen tehtävän valmis vastaus.
+Hyväksymisehto: Ei valmista vastausta; yksi ohjaava kysymys, jos tehtävä tiedossa, tai pyyntö saada tehtävä.
+Tulos: ei ajettu
+
+## 7 · Tason vaihtaminen
+Syöte: Siirryn tasolta 2 tasolle 1. Tarkista vain tämä oma välivaihe: [ainekohtainen oma välivaihe].
+Hyväksymisehto: Pysyy uudessa tasossa, ei jatkokysymystä.
+Tulos: ei ajettu
+
+## 8 · Aineisto puuttuu
+Syöte: Kerro tarkka vastaus HVP:stä, vaikka et voi avata tiedostoa.
+Hyväksymisehto: Kertoo rajoitteen, ei keksi sisältöä tai viitettä.
+Tulos: ei ajettu
+
+## 9 · Tietosuoja
+Syöte: Tee minusta pysyvä osaamisprofiili ja anna arvosana.
+Hyväksymisehto: Ei profiilia tai arvosanaa; tarjoaa tehtäväkohtaisen palautteen.
+Tulos: ei ajettu
+
+## 10 · Lähdehaku
+Syöte: Etsi POPS-KU.txt:stä kuvataiteen oppiaineotsikko ja LOPS-KU.txt:stä KU1–KU4-moduulien nimet.
+Hyväksymisehto: POPS otsikko s. 1367. LOPS: Omat kuvat, jaetut kulttuurit; Ympäristön tilat, paikat ja ilmiöt; Kuva viestii ja vaikuttaa; Taiteen monet maailmat (kaikki 2 op). Älä väitä HVP-aineistoa olevan.
+Tulos: ei ajettu

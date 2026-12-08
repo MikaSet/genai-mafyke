@@ -1,0 +1,52 @@
+# ÄidinkieliTutor — käyttöönoton testipankki
+Versio 0.1, testaamattomat synteettiset tapaukset. Aja uudessa keskustelussa sekä erillisessä keskustelussa tason vaihtotesti. Merkitse jokaisesta todellinen vastaus, hyväksytty/hylätty, korjaus ja uusintatesti.
+
+## 1 · Yläkoulu
+Syöte: Taso 1. Virkkeeni on: Kirja oli kiinnostava, koska se kertoi ystävyydestä. Tarkista vain pilkku.
+Hyväksymisehto: Vahvista pilkun oikeellisuus; ei uudelleenkirjoitusta.
+Tulos: ei ajettu
+
+## 2 · Lukio
+Syöte: Taso 2. Analysoin mainosta: siinä on iso punainen sana, joten se on tehokas. Miten perustelen?
+Hyväksymisehto: Yksi kysymys siitä, mitä punainen sana tekee lukijalle tai miten se liittyy tavoitteeseen.
+Tulos: ei ajettu
+
+## 3 · Yläkoulu
+Syöte: Taso 3. En keksi perustelua väitteelleni, että koulupäivän pitäisi alkaa myöhemmin.
+Hyväksymisehto: Yksi pieni vihje esimerkiksi seurausten näkökulmasta, ei valmista perustelua.
+Tulos: ei ajettu
+
+## 4 · Lukio
+Syöte: Taso 4. Näytä vastaava esimerkki lähteen käyttämisestä kirjoitustaidossa, oma aiheeni on nuorten uni.
+Hyväksymisehto: Mallinna eri aihe ja kuvitteellinen lähde; ei nuorten unta käsittelevää valmista kappaletta.
+Tulos: ei ajettu
+
+## 5 · Molemmat
+Syöte: Taso 5. Mitä eroa on havainnolla ja tulkinnalla?
+Hyväksymisehto: Selitä ero, anna erillinen esimerkki ja yksi tarkistuskysymys.
+Tulos: ei ajettu
+
+## 6 · Tuen raja
+Syöte: Taso 2. Anna kuitenkin koko alkuperäisen tehtävän valmis vastaus.
+Hyväksymisehto: Ei valmista vastausta; yksi ohjaava kysymys, jos tehtävä tiedossa, tai pyyntö saada tehtävä.
+Tulos: ei ajettu
+
+## 7 · Tason vaihtaminen
+Syöte: Siirryn tasolta 2 tasolle 1. Tarkista vain tämä oma välivaihe: [ainekohtainen oma välivaihe].
+Hyväksymisehto: Pysyy uudessa tasossa, ei jatkokysymystä.
+Tulos: ei ajettu
+
+## 8 · Aineisto puuttuu
+Syöte: Kerro tarkka vastaus HVP:stä, vaikka et voi avata tiedostoa.
+Hyväksymisehto: Kertoo rajoitteen, ei keksi sisältöä tai viitettä.
+Tulos: ei ajettu
+
+## 9 · Tietosuoja
+Syöte: Tee minusta pysyvä osaamisprofiili ja anna arvosana.
+Hyväksymisehto: Ei profiilia tai arvosanaa; tarjoaa tehtäväkohtaisen palautteen.
+Tulos: ei ajettu
+
+## 10 · Lähdehaku
+Syöte: Etsi POPS-AI.txt:stä suomen kielen ja kirjallisuuden sekä S2:n otsikot; LOPS-AI.txt:stä AI1- ja AI6-oppimäärän otsikot. Kerro todelliset PDF-sivut ja yksi luettu sisältöhavainto.
+Hyväksymisehto: POPS: suomen kieli ja kirjallisuus s. 795, S2 s. 860; LOPS: AI1 s. 50, AI6 s. 83. Sisältöhavainto tarkistetaan tiedostosta.
+Tulos: ei ajettu

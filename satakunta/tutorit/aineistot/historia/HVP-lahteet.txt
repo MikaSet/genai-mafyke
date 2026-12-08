@@ -1,0 +1,20 @@
+# HistoriaTutor — YTL:n lähderekisteri
+Tarkistettu virallisista tutkintokertojen hakemistoista 8.12.2026. Alla ei ole HVP:n kokotekstejä. Tarkista jokaisesta alkuperäisestä dokumentista otsikko, versio, aineisto ja oikeudet ennen liittämistä hyväksyttyyn palveluun. Älä päättele, että linkki on luettu.
+
+S2025 · Historia · 2025-09-17
+https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_HI_fi/grading-instructions.html
+Löytynyt YTL:n lopullisten HVP:iden hakemistosta; asiakirjan versio tarkistettava ennen liittämistä.
+Hakemisto: https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet/lopulliset-hyvan-vastauksen-piirteet-syksy-2025
+
+K2026 · Historia · 2026-03-25
+https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_HI_fi/grading-instructions.html
+Löytynyt YTL:n lopullisten HVP:iden hakemistosta; asiakirjan versio tarkistettava ennen liittämistä.
+Hakemisto: https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet/lopulliset-hyvan-vastauksen-piirteet-kevat-2026
+
+S2026 · Historia · 2026-09-22
+https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_HI_fi/grading-instructions.html
+Löytynyt YTL:n lopullisten HVP:iden hakemistosta; asiakirjan versio tarkistettava ennen liittämistä.
+Hakemisto: https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet/lopulliset-hyvan-vastauksen-piirteet-syksy-2026
+
+Koekohtaiset määräykset: https://www.ylioppilastutkinto.fi/fi/tutkinnon-toimeenpano/maaraykset-ja-ohjeet/yleiset-maaraykset-ja-ohjeet
+Julkaiseminen ja opetuskäyttö: https://www.ylioppilastutkinto.fi/fi/tietopalvelut/koesuoritusten-ja-koetehtavien-julkaiseminen-ja-opetuskaytto

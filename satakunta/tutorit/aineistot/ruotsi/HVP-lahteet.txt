@@ -1,0 +1,35 @@
+# RuotsiTutor — YTL:n lähderekisteri
+Tarkistettu virallisista tutkintokertojen hakemistoista 8.12.2026. Alla ei ole HVP:n kokotekstejä. Tarkista jokaisesta alkuperäisestä dokumentista otsikko, versio, aineisto ja oikeudet ennen liittämistä hyväksyttyyn palveluun. Älä päättele, että linkki on luettu.
+
+S2025 · Pitkä · 2025-09-22
+https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-22_BA_fi/grading-instructions.html
+Löytynyt YTL:n lopullisten HVP:iden hakemistosta; asiakirjan versio tarkistettava ennen liittämistä.
+Hakemisto: https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet/lopulliset-hyvan-vastauksen-piirteet-syksy-2025
+
+S2025 · Keskipitkä · 2025-09-22
+https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-22_BB_fi/grading-instructions.html
+Löytynyt YTL:n lopullisten HVP:iden hakemistosta; asiakirjan versio tarkistettava ennen liittämistä.
+Hakemisto: https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet/lopulliset-hyvan-vastauksen-piirteet-syksy-2025
+
+K2026 · Pitkä · 2026-03-23
+https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-23_BA_fi/grading-instructions.html
+Löytynyt YTL:n lopullisten HVP:iden hakemistosta; asiakirjan versio tarkistettava ennen liittämistä.
+Hakemisto: https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet/lopulliset-hyvan-vastauksen-piirteet-kevat-2026
+
+K2026 · Keskipitkä · 2026-03-23
+https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-23_BB_fi/grading-instructions.html
+Löytynyt YTL:n lopullisten HVP:iden hakemistosta; asiakirjan versio tarkistettava ennen liittämistä.
+Hakemisto: https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet/lopulliset-hyvan-vastauksen-piirteet-kevat-2026
+
+S2026 · Pitkä · 2026-09-21
+https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-21_BA_fi/grading-instructions.html
+Löytynyt YTL:n lopullisten HVP:iden hakemistosta; asiakirjan versio tarkistettava ennen liittämistä.
+Hakemisto: https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet/lopulliset-hyvan-vastauksen-piirteet-syksy-2026
+
+S2026 · Keskipitkä · 2026-09-21
+https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-21_BB_fi/grading-instructions.html
+Ristiriita: hakutuloksessa alustava otsikko; lopullisuus tarkistettava.
+Hakemisto: https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet/lopulliset-hyvan-vastauksen-piirteet-syksy-2026
+
+Koekohtaiset määräykset: https://www.ylioppilastutkinto.fi/fi/tutkinnon-toimeenpano/maaraykset-ja-ohjeet/koekohtaiset-maaraykset-ja-ohjeet/toisen-kotimaisen
+Julkaiseminen ja opetuskäyttö: https://www.ylioppilastutkinto.fi/fi/tietopalvelut/koesuoritusten-ja-koetehtavien-julkaiseminen-ja-opetuskaytto

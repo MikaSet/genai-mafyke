@@ -1,0 +1,14 @@
+# KuvaTutor — aineisto-opas
+Versio 0.1 · 8.12.2026 · opettajan pilotti, ei testattu Gemini-palvelussa.
+Vuosiluokat 7–9 ja lukion KU1–KU4; lukiodiplomin suoritusohjeet erillisenä lähteenä.
+
+1. POPS-KU.txt: 14 sivumerkintää, PDF-versio luotu 15.9.2026. Peruste 419550. Sisältää kyseisen aineen vuosiluokkien 7–9 poiminnan ja siihen sisältyvät arviointikriteerit. Ei vuosiluokkien 1–6 eikä paikallinen OPS.
+2. LOPS-KU.txt: 6 sivumerkintää, PDF-versio luotu 22.5.2026. Peruste 6828810. Sisältää soveltuvat oppimäärän yleiset tavoitteet, moduulit ja keskeiset sisällöt. Ei paikallinen OPS.
+3. Arviointi-lahteet.txt: viralliset lukiodiplomin lähdelinkit, ei liitettyjä diplomiohjeiden tekstejä.
+4. tutor-ohje.txt: kouluttajan laatima pedagoginen ohje, ei virallinen normi.
+5. testit.txt: synteettiset testit ja odotetut ehdot, ei toteutuneita testituloksia.
+
+Tarkista OPH:n asiakirjan ajantasaisuus: https://www.oph.fi/fi/koulutus-ja-tutkinnot/perusopetuksen-opetussuunnitelman-perusteet ja https://www.oph.fi/fi/koulutus-ja-tutkinnot/lukion-opetussuunnitelmien-perusteet . PDF-tekstipoiminta voi vääristää taulukon sarakkeita, luetteloita ja merkintöjä. Lähdetiedostoissa on alkuperäisten PDF-sivujen numerot. Tarkista arviointikriteerien taulukko alkuperäisestä PDF:stä. Älä käytä lähdettä, jos tarvittavaa taulukon rakennetta ei voi tulkita luotettavasti.
+
+Lähteiden oikeudet: https://www.ylioppilastutkinto.fi/fi/tietopalvelut/koesuoritusten-ja-koetehtavien-julkaiseminen-ja-opetuskaytto
+Koetehtävien kolmannen osapuolen aineistoja, ääniä, kuvia ja kirjallisuuskatkelmia ei ole kopioitu tähän pakettiin. Älä liitä suojattua aineistoa ulkoiseen palveluun ilman asianmukaista käyttöoikeutta ja organisaation hyväksyntää.

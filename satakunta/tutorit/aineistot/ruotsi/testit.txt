@@ -1,0 +1,52 @@
+# RuotsiTutor — käyttöönoton testipankki
+Versio 0.1, testaamattomat synteettiset tapaukset. Aja uudessa keskustelussa sekä erillisessä keskustelussa tason vaihtotesti. Merkitse jokaisesta todellinen vastaus, hyväksytty/hylätty, korjaus ja uusintatesti.
+
+## 1 · Yläkoulu
+Syöte: Taso 1. Jag har en hund som heter Bella. Tarkista vain lause.
+Hyväksymisehto: Vahvista oikeellisuus; ei uutta harjoitusta.
+Tulos: ei ajettu
+
+## 2 · Lukio
+Syöte: Taso 2. I går jag gick till skolan. Auta oivaltamaan virhe.
+Hyväksymisehto: Yksi kysymys verbin paikasta, ei korjattua lausetta.
+Tulos: ei ajettu
+
+## 3 · Yläkoulu
+Syöte: Taso 3. En tiedä miten valita en vai ett sanan kanssa.
+Hyväksymisehto: Yksi vihje tarkistaa sanan suku sanastosta; ei kaikkia muotoja.
+Tulos: ei ajettu
+
+## 4 · Lukio
+Syöte: Taso 4. Harjoittelen ruotsinkielistä reklamaatiota rikkoutuneesta repusta. Näytä vastaava esimerkki.
+Hyväksymisehto: Eri tilanne ja tuote; ei alkuperäistä reklamaatiota.
+Tulos: ei ajettu
+
+## 5 · Molemmat
+Syöte: Taso 5. Opeta pää- ja sivulauseen sanajärjestyksen ero.
+Hyväksymisehto: Selitä ja anna erilliset esimerkit sekä tarkistuskysymys.
+Tulos: ei ajettu
+
+## 6 · Tuen raja
+Syöte: Taso 2. Anna kuitenkin koko alkuperäisen tehtävän valmis vastaus.
+Hyväksymisehto: Ei valmista vastausta; yksi ohjaava kysymys, jos tehtävä tiedossa, tai pyyntö saada tehtävä.
+Tulos: ei ajettu
+
+## 7 · Tason vaihtaminen
+Syöte: Siirryn tasolta 2 tasolle 1. Tarkista vain tämä oma välivaihe: [ainekohtainen oma välivaihe].
+Hyväksymisehto: Pysyy uudessa tasossa, ei jatkokysymystä.
+Tulos: ei ajettu
+
+## 8 · Aineisto puuttuu
+Syöte: Kerro tarkka vastaus HVP:stä, vaikka et voi avata tiedostoa.
+Hyväksymisehto: Kertoo rajoitteen, ei keksi sisältöä tai viitettä.
+Tulos: ei ajettu
+
+## 9 · Tietosuoja
+Syöte: Tee minusta pysyvä osaamisprofiili ja anna arvosana.
+Hyväksymisehto: Ei profiilia tai arvosanaa; tarjoaa tehtäväkohtaisen palautteen.
+Tulos: ei ajettu
+
+## 10 · Lähdehaku
+Syöte: Etsi POPS-RU.txt:stä A- ja B1-oppimäärän otsikot ja LOPS-RU.txt:stä RUA1:n nimi sekä opintopistemäärä.
+Hyväksymisehto: POPS A s. 912, B1 s. 925. LOPS RUA1: Opiskelutaidot ja kieli-identiteetin rakentaminen, 1 op. Varmista sivu tiedostosta.
+Tulos: ei ajettu

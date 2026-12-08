@@ -1,0 +1,155 @@
+{
+  "version": "2026-12-08",
+  "source": {
+    "POPS": {
+      "id": 419550,
+      "pdf_created": "15.9.2026"
+    },
+    "LOPS": {
+      "id": 6828810,
+      "pdf_created": "22.5.2026"
+    }
+  },
+  "subjects": {
+    "aidinkieli": {
+      "code": "AI",
+      "scope": "Suomen kieli ja kirjallisuus sekä S2; vuosiluokat 7–9 ja lukio.",
+      "ranges": {
+        "POPS": [
+          [
+            792,
+            814,
+            "16.3.1. Äidinkieli ja kirjallisuus",
+            "16.3.1.1. Saamen kieli ja kirjallisuus"
+          ],
+          [
+            860,
+            875,
+            "16.3.1.1. Suomi toisena kielenä ja kirjallisuus",
+            "16.3.1.1. Suomi saamenkielisille"
+          ]
+        ],
+        "LOPS": [
+          [
+            49,
+            56,
+            "7.1. Äidinkieli ja kirjallisuus (AI)",
+            "7.1.2. Suomi viittomakielisille"
+          ],
+          [
+            83,
+            90,
+            "7.1.9. Suomi toisena kielenä ja kirjallisuus",
+            "7.1.10. Ruotsi toisena kielenä"
+          ]
+        ]
+      }
+    },
+    "ruotsi": {
+      "code": "RU",
+      "scope": "Toinen kotimainen kieli: perusopetuksen A, B1 ja äidinkielenomainen A; lukion A, B1, B3 ja äidinkielenomainen oppimäärä.",
+      "ranges": {
+        "POPS": [
+          [
+            911,
+            956,
+            "16.3.2. Toinen kotimainen kieli",
+            "16.3.2.1. Finska, A"
+          ]
+        ],
+        "LOPS": [
+          [
+            226,
+            241,
+            "7.19. Ruotsi (TKRU)",
+            "7.20. Temaattiset opinnot"
+          ]
+        ]
+      }
+    },
+    "saksa": {
+      "code": "DE",
+      "scope": "Saksaan soveltuvat vieraiden kielten yhteiset perusteet: perusopetuksen A/B1/B2 ja lukion A/B1/B2/B3.",
+      "ranges": {
+        "POPS": [
+          [
+            1001,
+            1002,
+            "16.3.3. Vieraat kielet",
+            "16.3.3.1. Englanti,"
+          ],
+          [
+            1025,
+            1038,
+            "16.3.3.1. Muu vieras kieli, A",
+            "16.3.3.1. Saamen kieli, A"
+          ],
+          [
+            1060,
+            1088,
+            "16.3.3.1. Vieras kieli, B1",
+            "16.3.4. Matematiikka"
+          ]
+        ],
+        "LOPS": [
+          [
+            241,
+            249,
+            "7.21. Vieraat kielet (VK)",
+            "7.21.2. Vieraat kielet, Aasian ja Afrikan kielet"
+          ],
+          [
+            252,
+            257,
+            "7.21.4. Vieraat kielet, B1",
+            "7.21.7. Vieraat kielet, englanti,"
+          ]
+        ]
+      }
+    },
+    "kuvataide": {
+      "code": "KU",
+      "scope": "Vuosiluokat 7–9 ja lukion KU1–KU4; lukiodiplomin suoritusohjeet erillisenä lähteenä.",
+      "ranges": {
+        "POPS": [
+          [
+            1367,
+            1380,
+            "16.3.15. Kuvataide",
+            "16.3.16. Käsityö"
+          ]
+        ],
+        "LOPS": [
+          [
+            170,
+            175,
+            "7.10. Kuvataide (KU)",
+            "7.11. Lukiodiplomit"
+          ]
+        ]
+      }
+    },
+    "historia": {
+      "code": "HI",
+      "scope": "Vuosiluokat 7–9 ja lukion HI1–HI6.",
+      "ranges": {
+        "POPS": [
+          [
+            1328,
+            1343,
+            "16.3.12. Historia",
+            "16.3.13. Yhteiskuntaoppi"
+          ]
+        ],
+        "LOPS": [
+          [
+            126,
+            133,
+            "7.7. Historia (HI)",
+            "7.8. Kemia"
+          ]
+        ]
+      }
+    }
+  }
+}
