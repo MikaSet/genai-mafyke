@@ -2,14 +2,14 @@
 
 OPH 4.5.2026. Lähde: https://www.oph.fi/sites/default/files/documents/Kuvataiteen_lukiodiplomin_teht%C3%A4v%C3%A4t%202026-2027_OPH%20fin.pdf
 
-Lähteen kuusi vaihtoehtoa, lyhyesti; valitaan yksi. A/B-vaihtoehdoista valitaan yksi. Toteutustavat ovat vapaita. Tarkista täsmällinen tehtävänanto alkuperäisestä PDF:stä.
+Käyttäjän toimittaman alkuperäisen PDF:n kaikki neljä sivua tarkastettu 9.12.2026. Lähteen kuusi vaihtoehtoa, lyhyesti; valitaan yksi. A/B-vaihtoehdoista valitaan yksi. Toteutustavat ovat vapaita. Tarkista täsmällinen tehtävänanto alkuperäisestä PDF:stä.
 
-1. Suullinen kulttuuri ja kieli (1A) tai Kalevala (1B), s. 1.
-2. Olemassa olevien esineiden muuntaminen tuotteeksi (2A) tai esineiden käyttö taideteoksessa (2B), s. 1–2.
-3. Uuden pelin/leikin suunnittelu (3A) tai aihetta käsittelevä teos (3B), s. 2.
-4. Oulun koulukunnan arkkitehtuuriajatteluun perustuva rakennus- tai uusiokäyttösuunnitelma, s. 3.
-5. Lintuja käsittelevä teos tai tuote, s. 3.
-6. Aitoutta käsittelevä yhteistyöprojekti tai yksilötyö; tekijyyden ja teknologian kysymykset, s. 4.
+1. Sanojen voima: puhuttu kieli ja suullinen kulttuuri (1A; puhutun materiaalin hyödyntäminen) tai Kalevala (1B), s. 1.
+2. Esineen uusi elämä: olemassa olevien esineiden muuntaminen tuotteeksi (2A; uuden materiaalin käytön minimointi) tai esineiden käyttö teoksessa (2B), s. 1–2.
+3. Pelit ja leikit: uuden pelin/leikin suunnittelu ja toteutus (3A; luonnokset, havainnekuvat tai prototyypit) tai aihetta käsittelevä teos (3B), s. 2.
+4. Inspiraationa Oulun koulu: koulukunnan arkkitehtuuriajatteluun perustuva rakennus- tai uusiokäyttösuunnitelma, visuaalisesti esitettynä, s. 3.
+5. Kuvassa lintu: lintuja käsittelevä teos tai tuote, s. 3.
+6. Alkuperän aitous: aitoutta käsittelevä yhteistyöprojekti tai yksilötyö; tekijyyden ja teknologian kysymykset, s. 4.
 
 ## Tutorikäyttö
 

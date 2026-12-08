@@ -15,4 +15,4 @@ Pyydä opiskelijaa kuvaamaan oma tavoite, visuaaliset ratkaisut, materiaalikokei
 - [Lukiodiplomin suoritusohjeet ja arviointi](Lukiodiplomi-2022.md)
 - [Lukuvuoden 2026–2027 tehtävät](Lukiodiplomi-2026-2027.md)
 
-Aiempi maininta kokotekstien puuttumisesta pätee edelleen; nämä ovat tarkistettuun tekstisisältöön perustuvia tiivistelmiä.
+Suoritusohjeen ja vuositehtävien alkuperäiset PDF:t saatiin käyttäjältä ja tarkistettiin 9.12.2026. Julkisessa kansiossa ovat tarkennetut tiivistelmät; käyttäjälle toimitettu erillinen viitepaketti sisältää myös sivukohtaisen koneellisen lähdetekstin. Lue alkuperäinen aina, jos tarkka sanamuoto ratkaisee.
