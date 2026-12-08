@@ -1,0 +1,92 @@
+[
+  {
+    "subject": "aidinkieli",
+    "level": "POPS",
+    "pages": 39,
+    "chunks": 14,
+    "source_sha": "2bbdf070ea063604627a959563b688059d98b1b5",
+    "source_chars": 122129,
+    "coverage": "all page-marker blocks preserved"
+  },
+  {
+    "subject": "aidinkieli",
+    "level": "LOPS",
+    "pages": 16,
+    "chunks": 6,
+    "source_sha": "7ec4d32f0a6e02ed41a5c96bd8cfdd3a4f5dbff8",
+    "source_chars": 51691,
+    "coverage": "all page-marker blocks preserved"
+  },
+  {
+    "subject": "ruotsi",
+    "level": "POPS",
+    "pages": 46,
+    "chunks": 16,
+    "source_sha": "d6a41f02e976df479546145f8445e66d499d15a6",
+    "source_chars": 143014,
+    "coverage": "all page-marker blocks preserved"
+  },
+  {
+    "subject": "ruotsi",
+    "level": "LOPS",
+    "pages": 16,
+    "chunks": 6,
+    "source_sha": "f2eb62e478611c34b4eb5c2705230065e81bde7c",
+    "source_chars": 40394,
+    "coverage": "all page-marker blocks preserved"
+  },
+  {
+    "subject": "saksa",
+    "level": "POPS",
+    "pages": 43,
+    "chunks": 16,
+    "source_sha": "28d05d5142f3d8bff9ca909a978bd7fe432071e3",
+    "source_chars": 135531,
+    "coverage": "all page-marker blocks preserved"
+  },
+  {
+    "subject": "saksa",
+    "level": "LOPS",
+    "pages": 15,
+    "chunks": 5,
+    "source_sha": "60e3ed37abdfd7c1eaefa2269137cd60ea94a32b",
+    "source_chars": 33748,
+    "coverage": "all page-marker blocks preserved"
+  },
+  {
+    "subject": "kuvataide",
+    "level": "POPS",
+    "pages": 14,
+    "chunks": 5,
+    "source_sha": "7589801822bf069c031811487caf9a3029639813",
+    "source_chars": 34739,
+    "coverage": "all page-marker blocks preserved"
+  },
+  {
+    "subject": "kuvataide",
+    "level": "LOPS",
+    "pages": 6,
+    "chunks": 2,
+    "source_sha": "fabd23a7d68476a9a9564acad83bf1cb7cb9e30a",
+    "source_chars": 21844,
+    "coverage": "all page-marker blocks preserved"
+  },
+  {
+    "subject": "historia",
+    "level": "POPS",
+    "pages": 16,
+    "chunks": 6,
+    "source_sha": "17e7d22657bf83adaec575ea18fa8163dcd74bef",
+    "source_chars": 42003,
+    "coverage": "all page-marker blocks preserved"
+  },
+  {
+    "subject": "historia",
+    "level": "LOPS",
+    "pages": 8,
+    "chunks": 3,
+    "source_sha": "f2af4a61c10fc4b5524d0b1dc33d1f100bcfc475",
+    "source_chars": 22266,
+    "coverage": "all page-marker blocks preserved"
+  }
+]

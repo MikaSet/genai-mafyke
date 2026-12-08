@@ -1,0 +1,3 @@
+# OPS-tekstikatkelmat viidelle tutorille
+
+Kopioi kunkin tutorin `references`-kansion sisältö vastaavan Skillin `references`-kansioon. Linkitä SKILL.md:stä kyseisen tutorin `references/OPS-hakemisto.md`. Aineisto perustuu olemassa oleviin OPH:n ePerusteiden PDF-tekstipoimintoihin (POPS 419550, PDF 15.9.2026; LOPS 6828810, PDF 22.5.2026). Alkuperäiset poiminnat säilyvät ennallaan. Katkelmat ovat enintään kolmen peräkkäisen PDF-sivun kokonaisuuksia, eivät uusia pedagogisia tiivistelmiä. Vuosiluokat 1–6, paikalliset OPSit, HVP-kokotekstit ja lukiodiplomiohjeet eivät sisälly. Taulukot ja ajantasaisuus on tarkistettava virallisesta lähteestä.
