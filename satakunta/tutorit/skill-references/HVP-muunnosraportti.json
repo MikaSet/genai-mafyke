@@ -1,0 +1,174 @@
+{
+  "checked": "2026-12-09",
+  "mode": "source-based short summaries and source cards; no full text",
+  "records": [
+    {
+      "id": "S2025-A_X",
+      "subject": "aidinkieli",
+      "summary": true,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-15_A_X_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2025-A_E",
+      "subject": "aidinkieli",
+      "summary": true,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-26_A_E_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2025-A5",
+      "subject": "aidinkieli",
+      "summary": true,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-26_A5_fi/grading-instructions.html"
+    },
+    {
+      "id": "K2026-A_X",
+      "subject": "aidinkieli",
+      "summary": true,
+      "status": "Lopullinen merkintä tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-10_A_X_fi/grading-instructions.html"
+    },
+    {
+      "id": "K2026-A_E",
+      "subject": "aidinkieli",
+      "summary": true,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-13_A_E_fi/grading-instructions.html"
+    },
+    {
+      "id": "K2026-A5",
+      "subject": "aidinkieli",
+      "summary": true,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-10_A5_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2026-A_X",
+      "subject": "aidinkieli",
+      "summary": true,
+      "status": "Lopullinen merkintä tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-14_A_X_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2026-A_E",
+      "subject": "aidinkieli",
+      "summary": true,
+      "status": "Asiakirjan sisältöä tai lopullisuutta ei saatu kokonaan varmennettua",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-25_A_E_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2026-A5",
+      "subject": "aidinkieli",
+      "summary": false,
+      "status": "Asiakirjan sisältöä tai lopullisuutta ei saatu kokonaan varmennettua",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-25_A5_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2025-BA",
+      "subject": "ruotsi",
+      "summary": true,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-22_BA_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2025-BB",
+      "subject": "ruotsi",
+      "summary": true,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-22_BB_fi/grading-instructions.html"
+    },
+    {
+      "id": "K2026-BA",
+      "subject": "ruotsi",
+      "summary": true,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-23_BA_fi/grading-instructions.html"
+    },
+    {
+      "id": "K2026-BB",
+      "subject": "ruotsi",
+      "summary": false,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-23_BB_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2026-BA",
+      "subject": "ruotsi",
+      "summary": true,
+      "status": "Lopullinen merkintä tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-21_BA_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2026-BB",
+      "subject": "ruotsi",
+      "summary": true,
+      "status": "Alustava – ei lopulliseen arviointiin",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-21_BB_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2025-SA",
+      "subject": "saksa",
+      "summary": true,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-19_SA_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2025-SC",
+      "subject": "saksa",
+      "summary": true,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-29_SC_fi/grading-instructions.html"
+    },
+    {
+      "id": "K2026-SA",
+      "subject": "saksa",
+      "summary": true,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-16_SA_fi/grading-instructions.html"
+    },
+    {
+      "id": "K2026-SC",
+      "subject": "saksa",
+      "summary": true,
+      "status": "Lopullinen merkintä tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-12_SC_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2026-SA",
+      "subject": "saksa",
+      "summary": false,
+      "status": "Asiakirjan sisältöä tai lopullisuutta ei saatu kokonaan varmennettua",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-18_SA_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2026-SC",
+      "subject": "saksa",
+      "summary": false,
+      "status": "Asiakirjan sisältöä tai lopullisuutta ei saatu kokonaan varmennettua",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-28_SC_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2025-HI",
+      "subject": "historia",
+      "summary": true,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_HI_fi/grading-instructions.html"
+    },
+    {
+      "id": "K2026-HI",
+      "subject": "historia",
+      "summary": true,
+      "status": "YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_HI_fi/grading-instructions.html"
+    },
+    {
+      "id": "S2026-HI",
+      "subject": "historia",
+      "summary": true,
+      "status": "Lopullinen merkintä tarkistettu",
+      "url": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_HI_fi/grading-instructions.html"
+    }
+  ]
+}

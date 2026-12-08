@@ -1,0 +1,3 @@
+# HVP-aineisto Skill-tutoreille
+
+Kunkin oppiaineen references-kansiossa HVP-hakemisto.md (kuvataiteessa Arviointi-hakemisto.md). HVP-tekstit ovat rajattuja pedagogisia tiivistelmiä ja lähdekortteja, eivät kokonaisia arviointiasiakirjoja. Alkuperäisten asiakirjojen URL-osoitteet ja tutkintokerrat säilytetään. Käytä lähdekorttia vain alkuperäisen asiakirjan paikantamiseen. YTL:n julkaisuohje: https://www.ylioppilastutkinto.fi/fi/tietopalvelut/koesuoritusten-ja-koetehtavien-julkaiseminen-ja-opetuskaytto . Kolmannen osapuolen aineistoja ei kopioida. Oppilaan virallista arviointia ei delegoida tutorille.
