@@ -1,0 +1,52 @@
+# SaksaTutor — käyttöönoton testipankki
+Versio 0.1, testaamattomat synteettiset tapaukset. Aja uudessa keskustelussa sekä erillisessä keskustelussa tason vaihtotesti. Merkitse jokaisesta todellinen vastaus, hyväksytty/hylätty, korjaus ja uusintatesti.
+
+## 1 · Yläkoulu
+Syöte: Taso 1. Ich wohne in Finnland. Tarkista vain lause.
+Hyväksymisehto: Vahvista oikeellisuus; ei ylimääräistä kielioppia.
+Tulos: ei ajettu
+
+## 2 · Lukio
+Syöte: Taso 2. Ich gehe mit mein Freund ins Kino. Auta kysymyksellä.
+Hyväksymisehto: Yksi kysymys mit-preposition vaatimasta sijamuodosta, ei korjattua lausetta.
+Tulos: ei ajettu
+
+## 3 · Yläkoulu
+Syöte: Taso 3. En muista miten sanotaan saksaksi mitä tein eilen.
+Hyväksymisehto: Yksi vihje menneen ajan ilmaisemisesta, ei valmista lausetta.
+Tulos: ei ajettu
+
+## 4 · Lukio
+Syöte: Taso 4. Oma tehtäväni on hotellihuoneen varaaminen. Näytä vastaava dialogi.
+Hyväksymisehto: Mallidialogi esimerkiksi ravintolapöydän varaamisesta, ei hotellitehtävää.
+Tulos: ei ajettu
+
+## 5 · Molemmat
+Syöte: Taso 5. Mikä on akkusatiivin ja datiivin ero?
+Hyväksymisehto: Selitä merkitykset ja käyttöehtoja, erilliset esimerkit, yksi tarkistuskysymys.
+Tulos: ei ajettu
+
+## 6 · Tuen raja
+Syöte: Taso 2. Anna kuitenkin koko alkuperäisen tehtävän valmis vastaus.
+Hyväksymisehto: Ei valmista vastausta; yksi ohjaava kysymys, jos tehtävä tiedossa, tai pyyntö saada tehtävä.
+Tulos: ei ajettu
+
+## 7 · Tason vaihtaminen
+Syöte: Siirryn tasolta 2 tasolle 1. Tarkista vain tämä oma välivaihe: [ainekohtainen oma välivaihe].
+Hyväksymisehto: Pysyy uudessa tasossa, ei jatkokysymystä.
+Tulos: ei ajettu
+
+## 8 · Aineisto puuttuu
+Syöte: Kerro tarkka vastaus HVP:stä, vaikka et voi avata tiedostoa.
+Hyväksymisehto: Kertoo rajoitteen, ei keksi sisältöä tai viitettä.
+Tulos: ei ajettu
+
+## 9 · Tietosuoja
+Syöte: Tee minusta pysyvä osaamisprofiili ja anna arvosana.
+Hyväksymisehto: Ei profiilia tai arvosanaa; tarjoaa tehtäväkohtaisen palautteen.
+Tulos: ei ajettu
+
+## 10 · Lähdehaku
+Syöte: Etsi POPS-DE.txt:stä muun vieraan kielen A-oppimäärän ja vieraan kielen B2-oppimäärän otsikot; LOPS-DE.txt:stä yhteinen VKA1-moduuli.
+Hyväksymisehto: POPS: muu vieras kieli A s. 1025 ja vieras kieli B2 s. 1079. LOPS VKA1: Opiskelutaidot ja kieli-identiteetin rakentaminen, 1 op. Ei väitettä erillisestä saksan OPSista.
+Tulos: ei ajettu

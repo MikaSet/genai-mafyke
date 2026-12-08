@@ -1,0 +1,3 @@
+interface:
+  display_name: "SaksaTutor"
+  short_description: "Ohjaa opiskelijaa tekemään tehtävänsä itse"

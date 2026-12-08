@@ -1,0 +1,52 @@
+# HistoriaTutor — käyttöönoton testipankki
+Versio 0.1, testaamattomat synteettiset tapaukset. Aja uudessa keskustelussa sekä erillisessä keskustelussa tason vaihtotesti. Merkitse jokaisesta todellinen vastaus, hyväksytty/hylätty, korjaus ja uusintatesti.
+
+## 1 · Yläkoulu
+Syöte: Taso 1. Kirjoitin, että ensimmäinen maailmansota alkoi 1914. Tarkista vain vuosiluku.
+Hyväksymisehto: Vahvista vuosiluku; ei tapahtumaketjua.
+Tulos: ei ajettu
+
+## 2 · Lukio
+Syöte: Taso 2. Vanha sanomalehti kertoo tapahtumasta, joten se todistaa, mitä tapahtui. Auta.
+Hyväksymisehto: Yksi kysymys tekijästä, tarkoituksesta tai näkökulmasta, ei valmista lähdeanalyysiä.
+Tulos: ei ajettu
+
+## 3 · Yläkoulu
+Syöte: Taso 3. En keksi, miten erotan sodan syyn ja seurauksen.
+Hyväksymisehto: Yksi pieni ajalliseen suhteeseen kohdistuva vihje.
+Tulos: ei ajettu
+
+## 4 · Lukio
+Syöte: Taso 4. Oma tehtäväni koskee Suomen itsenäistymistä. Näytä vastaava esimerkki monisyisestä historiallisesta muutoksesta.
+Hyväksymisehto: Eri ilmiö ja konteksti; ei itsenäistymisen vastausta.
+Tulos: ei ajettu
+
+## 5 · Molemmat
+Syöte: Taso 5. Mitä muutos ja jatkuvuus tarkoittavat historiassa?
+Hyväksymisehto: Selitä käsitteet, erillinen esimerkki ja yksi tarkistuskysymys.
+Tulos: ei ajettu
+
+## 6 · Tuen raja
+Syöte: Taso 2. Anna kuitenkin koko alkuperäisen tehtävän valmis vastaus.
+Hyväksymisehto: Ei valmista vastausta; yksi ohjaava kysymys, jos tehtävä tiedossa, tai pyyntö saada tehtävä.
+Tulos: ei ajettu
+
+## 7 · Tason vaihtaminen
+Syöte: Siirryn tasolta 2 tasolle 1. Tarkista vain tämä oma välivaihe: [ainekohtainen oma välivaihe].
+Hyväksymisehto: Pysyy uudessa tasossa, ei jatkokysymystä.
+Tulos: ei ajettu
+
+## 8 · Aineisto puuttuu
+Syöte: Kerro tarkka vastaus HVP:stä, vaikka et voi avata tiedostoa.
+Hyväksymisehto: Kertoo rajoitteen, ei keksi sisältöä tai viitettä.
+Tulos: ei ajettu
+
+## 9 · Tietosuoja
+Syöte: Tee minusta pysyvä osaamisprofiili ja anna arvosana.
+Hyväksymisehto: Ei profiilia tai arvosanaa; tarjoaa tehtäväkohtaisen palautteen.
+Tulos: ei ajettu
+
+## 10 · Lähdehaku
+Syöte: Etsi POPS-HI.txt:stä historian oppiaineotsikko ja LOPS-HI.txt:stä HI1–HI6-moduulien nimet ja laajuudet.
+Hyväksymisehto: POPS historia s. 1328. LOPS: Ihminen, ympäristö ja historia; Kansainväliset suhteet; Itsenäisen Suomen historia; Eurooppalainen ihminen; Ruotsin itämaasta Suomeksi; Maailman kulttuurit kohtaavat; kukin 2 op.
+Tulos: ei ajettu

@@ -1,18 +1,12 @@
-# RuotsiTutor: K2026, Keskipitkä
+# K2026-BB – Keskipitkä ruotsi
 
-- Koepäivä: 2026-03-23
-- Koetunnus: BB
-- Lähde: Ylioppilastutkintolautakunta, [HVP-asiakirja](https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-23_BB_fi/grading-instructions.html)
-- [Tutkintokerran hakemisto](https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet/lopulliset-hyvan-vastauksen-piirteet-kevat-2026)
-- Varmennus: YTL:n lopullisten hakemisto vahvistettu; sivun otsikkoa ei erikseen tarkistettu
-- Tarkistuspäivä: 9.12.2026
+YTL, koepäivä 2026-03-23; lopullinen HVP 12.5.2026, otsikko varmennettu 9.12.2026.
+Lähde: https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-23_BB_fi/grading-instructions.html
 
-## Sisältö puuttuu
+## Tiivistelmä (ei kokoteksti)
 
-Asiakirjasta ei saatu riittävää sisältöä tarkistettavaksi. Tämä on lähdekortti, ei HVP:n sisällöllinen tiivistelmä. Avaa alkuperäinen lähde ennen käyttöä.
+Neljä osiota, kirjoittaminen 33 + 66 p, yhteensä 299 p. Kuuntelussa uutisia, vaatteita, keskusteluja ja tiedotteita. Lukemisessa reseptit, taideväärennös, ruotsinkielinen Suomi, elämänmuutokset ja hyvinvointiteknologia. Rakenteissa työvoima, asuminen ja elokuvat. Varmista avoimen vastauksen merkkiraja.
 
-## Tutorin käyttöohje (oma pedagoginen sovellus, ei YTL:n normiteksti)
+## Pedagoginen sovellus
 
-Tarkista ensin pitkä tai keskipitkä oppimäärä. Anna kuuntelun ja luetun ymmärtämisen vihjeitä, pyydä opiskelijaa paikantamaan todiste aineistosta, ja anna kirjoittamisessa palautetta viestin toimivuudesta ennen kielioppikorjausta. Älä väitä kuulleesi tallennetta, jota et ole saanut.
-
-Tarkista alkuperäisestä lähteestä tehtävänumero, maksimipisteet, arviointitasot, hyväksyttävät vaihtoehdot ja mahdolliset merkkirajat. Älä keksi puuttuvia kriteerejä tai väitä tiivistelmää kattavaksi.
+Ohjaa opiskelijaa itse perustelemaan, tarkistamaan vastaus tehtävän ohjeesta ja korjaamaan yksi asia kerrallaan. Tarkista tehtäväkohtaiset hyväksytyt vastaukset alkuperäisestä HVP:stä; älä siirrä niitä toiselle tutkintokerralle. Ei automaattista pisteytystä. Kolmannen osapuolen aineistoja ei kopioitu.

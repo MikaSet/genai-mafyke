@@ -1,0 +1,3 @@
+# Täydennykset 9.12.2026
+
+Varmennettu viisi HVP-asiakirjaa (K2025 A5, BB, SA, SC; K2026 BB) sekä OPH:n kuvataiteen lukiodiplomiohjeen ja lukuvuoden 2026–2027 tehtävien tekstisisällöt. Syksyn 2026 A5, BB, SA ja SC eivät auenneet tässä tarkistuksessa. Vanhempien HVP:iden käyttö on harjoitteluun, ei toisen kokeen arvosteluun. Aiemmat HVP-kortit ovat edelleen erikseen tarkistettavia. Kuvataiteen PDF-sivukuvat eivät auenneet; alkuperäisiä PDF:iä tarvitaan visuaaliseen tarkistukseen. Skill-lähdekansiot sisältävät SKILL.md:n, agents/openai.yaml:n ja viitteet. Käytännön tutoritestaus ja alkuperäisten POPS-taulukoiden visuaalinen tarkistus ovat kesken.

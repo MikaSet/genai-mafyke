@@ -9,3 +9,10 @@ Kuvataiteessa käytä POPS-KU-katkelmien päättöarvioinnin tavoitteita ja LOPS
 ## Tutorin oma pedagoginen sovellus
 
 Pyydä opiskelijaa kuvaamaan oma tavoite, visuaaliset ratkaisut, materiaalikokeilut, työskentely ja itsearviointi. Anna palautetta prosessista, perustelluista ratkaisuista ja kuvallisesta ilmaisusta. Älä arvioi pelkästään esteettistä mieltymystä tai tee teosta opiskelijan puolesta. Älä keksi lukiodiplomin arviointikriteerejä. Suoritusohjeiden ja vuositehtävien kokotekstiä ei sisälly.
+
+## Lisätyt lähdekatkelmat
+
+- [Lukiodiplomin suoritusohjeet ja arviointi](Lukiodiplomi-2022.md)
+- [Lukuvuoden 2026–2027 tehtävät](Lukiodiplomi-2026-2027.md)
+
+Aiempi maininta kokotekstien puuttumisesta pätee edelleen; nämä ovat tarkistettuun tekstisisältöön perustuvia tiivistelmiä.
