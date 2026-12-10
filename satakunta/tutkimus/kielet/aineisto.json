@@ -1,0 +1,118 @@
+{
+  "version": "2026-12-10 / osittainen palautus",
+  "studies": [
+    {
+      "id": "A2-R001",
+      "title": "Meyer ym. (2024)",
+      "stage": "10. luokka",
+      "n": "459",
+      "design": "Satunnaistettu koe",
+      "method": "GPT-3.5 Turbo, argumentoiva englanninkielinen kirjoittaminen",
+      "result": "Tarkat tulokset tarkistettava",
+      "source": "https://doi.org/10.1016/j.caeai.2023.100199",
+      "topic": "Vieraat kielet",
+      "support": "ET",
+      "limits": "Alkuperäinen raportti ei ollut tässä keskustelussa kokonaan saatavilla. Ei uudelleen varmennettu.",
+      "status": "Aiemman katsauksen palautettu ehdokastieto",
+      "type": "Tutkimusehdokas"
+    },
+    {
+      "id": "A2-R002",
+      "title": "Mahapatra (2024)",
+      "stage": "Korkeakoulu",
+      "n": "ET",
+      "design": "Monimenetelmällinen",
+      "method": "Akateeminen englanninkielinen kirjoittaminen",
+      "result": "Otos ja vaikutus tarkistettava",
+      "source": "",
+      "topic": "Vieraat kielet",
+      "support": "ET",
+      "limits": "Alkuperäinen raportti ei ollut tässä keskustelussa kokonaan saatavilla. Ei uudelleen varmennettu.",
+      "status": "Aiemman katsauksen palautettu ehdokastieto",
+      "type": "Tutkimusehdokas"
+    },
+    {
+      "id": "A2-R003",
+      "title": "Abdelhalim & Alsehibany (2025)",
+      "stage": "ET",
+      "n": "71",
+      "design": "Kontrolloitu interventio",
+      "method": "Sanaston harjoittelu",
+      "result": "Tarkat tulokset tarkistettava",
+      "source": "",
+      "topic": "Vieraat kielet",
+      "support": "ET",
+      "limits": "Alkuperäinen raportti ei ollut tässä keskustelussa kokonaan saatavilla. Ei uudelleen varmennettu.",
+      "status": "Aiemman katsauksen palautettu ehdokastieto",
+      "type": "Tutkimusehdokas"
+    },
+    {
+      "id": "A2-R004",
+      "title": "Albaqami & Alahmadi (2026)",
+      "stage": "ET",
+      "n": "40",
+      "design": "Neljä viikkoa ja neljän viikon viivästetty mittaus",
+      "method": "GPT-4 ChatGPT, Vocabulary Knowledge Scale",
+      "result": "Aiemman raportin mukaan paremmat välittömät ja viivästetyt tulokset; tarkistettava",
+      "source": "",
+      "topic": "Vieraat kielet",
+      "support": "ET",
+      "limits": "Alkuperäinen raportti ei ollut tässä keskustelussa kokonaan saatavilla. Ei uudelleen varmennettu.",
+      "status": "Aiemman katsauksen palautettu ehdokastieto",
+      "type": "Tutkimusehdokas"
+    },
+    {
+      "id": "A2-R005",
+      "title": "Lei ym. (2026)",
+      "stage": "ET",
+      "n": "16",
+      "design": "Kuusi viikkoa, valmiit ryhmät",
+      "method": "Kiinan kielen harjoittelu",
+      "result": "Aiemman raportin mukaan semanttis-syntaktista kehitystä, fonologinen muutos samankaltainen; tarkistettava",
+      "source": "",
+      "topic": "Vieraat kielet",
+      "support": "ET",
+      "limits": "Alkuperäinen raportti ei ollut tässä keskustelussa kokonaan saatavilla. Ei uudelleen varmennettu.",
+      "status": "Aiemman katsauksen palautettu ehdokastieto",
+      "type": "Tutkimusehdokas"
+    },
+    {
+      "id": "A2-R006",
+      "title": "Al-khresheh & Alruwaili (2026)",
+      "stage": "ET",
+      "n": "42 (20/22)",
+      "design": "12 viikkoa",
+      "method": "ChatGPT:n kirjalliset dialogit ja luokkahuoneen roolipelit",
+      "result": "Tarkat tulokset tarkistettava",
+      "source": "",
+      "topic": "Vieraat kielet",
+      "support": "ET",
+      "limits": "Alkuperäinen raportti ei ollut tässä keskustelussa kokonaan saatavilla. Ei uudelleen varmennettu.",
+      "status": "Aiemman katsauksen palautettu ehdokastieto",
+      "type": "Tutkimusehdokas"
+    },
+    {
+      "id": "A2-R007",
+      "title": "Obaid (2026)",
+      "stage": "ET",
+      "n": "42",
+      "design": "Yhden ryhmän ennen–jälkeen, kuusi viikkoa",
+      "method": "Kielen harjoittelu",
+      "result": "Aiemman raportin mukaan ahdistus 3,71 → 2,84; ei kontrollia, tarkistettava",
+      "source": "",
+      "topic": "Vieraat kielet",
+      "support": "ET",
+      "limits": "Alkuperäinen raportti ei ollut tässä keskustelussa kokonaan saatavilla. Ei uudelleen varmennettu.",
+      "status": "Aiemman katsauksen palautettu ehdokastieto",
+      "type": "Tutkimusehdokas"
+    }
+  ],
+  "ideas": [],
+  "demos": [],
+  "notes": [
+    {
+      "heading": "AJO 2 – rajaus",
+      "text": "Seitsemän aiemman katsauksen tutkimusehdokasta. Alkuperäinen PDF GenAI_kieltenopetus_koulutus.pdf ei ollut saatavilla tässä keskustelussa. Puuttuvat lähteet ja opetuskokeilut täydennettävä alkuperäisestä raportista."
+    }
+  ]
+}
